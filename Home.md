@@ -1,4 +1,25 @@
+# Wheel Game Progress Report [10/28/22]:
+
+
+## Prompts:
+ I have the system for assigning prompts done. It has a few different options for multiple prompts per round, if I get to implement this feature
+
+
+## Lobby Setup:
+ I was waiting until we talked about databases to set this part of the project up, but with so little time left I had to go ahead. I created a small database using MySQL to store lobby, player, and image information. Using this, I was able to write a PHP script that connects to the database and is capable of creating lobbies, as well as adding players to them.
+
+
+## Style:
+ I still have very little done in terms of style. With so much functionality to go and so little time, I'm still planning to get this done near the end.
+
+
+
+
+
+***
+
 # Wheel Game Progress Report [10/3/22]:
+
 
 ## Canvas:
  The canvas for drawing is functionally complete. You can draw using the mouse, pick colors and line weights from the palette, and use an eraser as well.
